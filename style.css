@@ -8,7 +8,7 @@
 body {
   min-height: 100vh;
   background: linear-gradient(135deg, #fdf4ff 0%, #eef2ff 50%, #fef9c3 100%);
-  color: #1e1b4b;
+  color: #5cc16c;
   display: flex;
   justify-content: center;
   padding: 36px 16px;
@@ -31,7 +31,7 @@ body {
 .subtitle {
   font-size: 12px;
   font-weight: 600;
-  color: #5b3df5;
+  color: #428638;
   text-transform: uppercase;
 }
 
@@ -43,17 +43,17 @@ h1 {
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #5b3df5;
+  background: #22631c;
   color: #fff;
   font-weight: 700;
   font-size: 14px;
   display: grid;
   place-items: center;
-  box-shadow: 0 8px 20px rgba(91, 61, 245, 0.25);
+  box-shadow: 0 8px 20px rgba(139, 233, 145, 0.25);
 }
 
 .banner {
-  background: linear-gradient(135deg, #6c47ff, #4f2fe6);
+  background: linear-gradient(135deg, #16b82e, #3a6d42);
   color: #fff;
   padding: 16px 18px;
   border-radius: 18px;
@@ -65,7 +65,7 @@ h1 {
 }
 
 .banner button {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(54, 192, 234, 0.2);
   color: #fff;
   border: none;
   padding: 7px 12px;
@@ -96,7 +96,7 @@ h1 {
   border-radius: 10px;
   padding: 6px 8px;
   font-size: 12px;
-  color: #4b5563;
+  color: #124f18;
   background: #f9fafb;
 }
 
@@ -105,7 +105,7 @@ h1 {
   height: 38px;
   border: none;
   border-radius: 12px;
-  background: #5b3df5;
+  background: #24e742;
   color: #fff;
   font-size: 20px;
   cursor: pointer;
@@ -122,14 +122,14 @@ h1 {
   border: none;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.8);
-  color: #6b7280;
+  color: #21a72a;
   font-weight: 600;
   font-size: 13px;
   cursor: pointer;
 }
 
 .tab.active {
-  background: #5b3df5;
+  background: #1b4922;
   color: #fff;
 }
 
@@ -162,7 +162,7 @@ h1 {
 .task input[type="checkbox"] {
   width: 18px;
   height: 18px;
-  accent-color: #5b3df5;
+  accent-color: #7ff48b;
 }
 
 .task-cat {
@@ -187,7 +187,7 @@ h1 {
   padding: 4px 10px;
   border-radius: 999px;
   background: #ede9fe;
-  color: #5b3df5;
+  color: #215214;
 }
 
 .task.done .badge {
@@ -204,12 +204,12 @@ h1 {
 }
 
 .del-btn:hover {
-  color: #ef4444;
+  color: #143824;
 }
 
 .empty {
   text-align: center;
-  color: #6b7280;
+  color: #43904a;
   padding: 24px;
   font-size: 14px;
 }
